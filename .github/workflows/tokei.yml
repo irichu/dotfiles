@@ -23,7 +23,7 @@ jobs:
         run: jq --version
 
       - name: Install tokei
-        uses: taiki-e/install-action@v2.90.6
+        uses: taiki-e/install-action@v2.90.11
         with:
           tool: tokei
 
