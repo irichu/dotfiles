@@ -69,6 +69,8 @@ English / [Japanese(日本語)]
 
 Welcome to my dotfiles. [This GitHub repository] helps easily set up a fast and intuitive desktop and terminal environment. This setup installs Zsh with starship prompt, tmux, Neovim, and Golang and Rust-based command-line tools that starts and operates quickly. I would be delighted if even a single element leads to a new discovery for you. Grateful that you found this project and took a look!
 
+### Ubuntu Desktop
+
 <img
   src="https://irichu.github.io/dotfiles/assets/images/irichu-dotfiles-ubuntu-desktop-terminal.png"
   width="800"
@@ -78,6 +80,13 @@ Welcome to my dotfiles. [This GitHub repository] helps easily set up a fast and 
   src="https://irichu.github.io/dotfiles/assets/images/irichu-dotfiles-ubuntu-desktop-guiapps.png"
   width="800"
   alt="irichu dotfiles ubuntu desktop vscode nautilus">
+
+### Zed
+
+<img
+  src="https://irichu.github.io/dotfiles/assets/images/irichu-dotfiles-zed.png"
+  width="800"
+  alt="irichu dotfiles zed image">
 
 ## 🚀 Installation
 

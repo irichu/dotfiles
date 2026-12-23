@@ -229,10 +229,12 @@
   "agent": {
     "dock": "right",
     "play_sound_when_agent_done": "when_hidden",
-    "notify_when_agent_waiting": "all_screens",
+    "notify_when_agent_waiting": "always",
     "show_turn_stats": true,
-    "sidebar_side": "right",
     "single_file_review": true,
+    "threads_sidebar": {
+      "position": "right",
+    },
     "use_modifier_to_send": true,
   },
   "agent_buffer_font_size": 15,

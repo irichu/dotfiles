@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.11.4
+
+### Changed
+
+- Updated Neovim plugins and Zed agent settings.
+
+### Fixed
+
+- Corrected the cherry-pick reset shortcut in Lazygit.
+
 ## 0.11.3
 
 ### Fixed

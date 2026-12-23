@@ -40,6 +40,8 @@ jobs:
         run: curl -L -o assets/images/irichu-dotfiles-ubuntu2404-desktop-terminal.png https://github.com/irichu/dotfiles/releases/download/v0.7.0/ubuntu2404-desktop-terminal.png
       - name: download ubuntu desktop image
         run: curl -L -o assets/images/irichu-dotfiles-ubuntu-desktop-guiapps.png https://github.com/irichu/dotfiles/releases/download/v0.6.3/ubuntu-desktop-guiapps.png
+      - name: download zed image
+        run: curl -L -o assets/images/irichu-dotfiles-zed.png https://github.com/irichu/dotfiles/releases/download/v0.11.3/zed.png
       - name: Copy _includes to ./
         run: cp -r .github/pages/_includes ./
       - name: Copy favicon.ico to ./

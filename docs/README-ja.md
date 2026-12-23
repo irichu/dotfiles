@@ -92,6 +92,11 @@
   width="800"
   alt="irichu dotfiles ubuntu desktop vscode nautilus">
 
+<img
+  src="https://irichu.github.io/dotfiles/assets/images/irichu-dotfiles-zed.png"
+  width="800"
+  alt="irichu dotfiles zed image">
+
 このDotfilesリポジトリの内容は、GitHub Pagesでもご覧いただけます。
 
 - <a href="https://github.com/irichu/dotfiles" rel="me">GitHubリポジトリ版</a>
