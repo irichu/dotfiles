@@ -3197,7 +3197,7 @@ help | -h | --help)
 version | -v | --version)
   VERSION=$(cat "$SCRIPT_DIR"/assets/txt/version.txt)
   echo "dotfiles version: $VERSION"
-  echo "MIT License (c) 2025 irichu"
+  echo "MIT License (c) 2025–2026 irichu"
   exit 0
   ;;
 tmux-theme)
